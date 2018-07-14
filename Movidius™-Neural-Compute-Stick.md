@@ -74,3 +74,4 @@ cd /opt/intel/computer_vision_sdk_2018.2.300/deployment_tools/inference_engine/s
 -m_va /opt/intel/computer_vision_sdk_fpga_2018.1.267/deployment_tools/demo/../intel_models/vehicle-attributes-recognition-barrier-0010/FP16/vehicle-attributes-recognition-barrier-0010.xml \
 -m_lpr /opt/intel/computer_vision_sdk_fpga_2018.1.267/deployment_tools/demo/../intel_models/license-plate-recognition-barrier-0001/FP16/license-plate-recognition-barrier-0001.xml
 ```
+![demo show](https://github.com/junxnone/junxnone.github.io/blob/master/_img/openvinodemowithncsdk.png)
