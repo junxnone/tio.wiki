@@ -2,4 +2,7 @@
 * [Yocto](https://github.com/junxnone/yocto4intel-corei7-64/wiki/Yocto-%E6%A1%86%E6%9E%B6)
 * Raspberry PI
    * [Raspberrypi Install raspbian](https://github.com/junxnone/junxnone.github.io/wiki/Raspberrypi-Install-raspbian)
+   * Raspberrypi Samba
 * [Movidius™ Neural Compute Stick](https://github.com/junxnone/junxnone.github.io/wiki/Movidius%E2%84%A2-Neural-Compute-Stick)
+   * ncsdk
+   * ncappzoo
