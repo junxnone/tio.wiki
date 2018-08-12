@@ -7,3 +7,4 @@
 * [Movidius™ Neural Compute Stick](https://github.com/junxnone/junxnone.github.io/wiki/Movidius%E2%84%A2-Neural-Compute-Stick)
    * ncsdk
    * ncappzoo
+* [Markdown 语法](https://github.com/junxnone/junxnone.github.io/wiki/Github-Markdown-%E8%AF%AD%E6%B3%95)
