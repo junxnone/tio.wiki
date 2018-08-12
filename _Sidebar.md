@@ -6,7 +6,7 @@
    * Raspberrypi Samba
    * [Boot from USB drive
 ](https://github.com/junxnone/junxnone.github.io/wiki/Raspberrypi-Boot-from-USB-drive)
-   * [shadowsocks client setup](https://github.com/junxnone/junxnone.github.io/wiki/Raspberrypi-3B-shadowsocks-client-setup)
+   * [shadowsocks setup](https://github.com/junxnone/junxnone.github.io/wiki/Raspberrypi-3B-shadowsocks-client-setup)
 * [Movidius™ Neural Compute Stick](https://github.com/junxnone/junxnone.github.io/wiki/Movidius%E2%84%A2-Neural-Compute-Stick)
    * ncsdk
    * ncappzoo
