@@ -1,6 +1,7 @@
 
 > This is "How to Fxxk the Greatwall for LAN with the Raspberrypi 3B?"
 1. 需要墙外服务器
+2. Raspberrypi 3B
 ---
 
 
