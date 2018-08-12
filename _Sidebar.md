@@ -2,11 +2,11 @@
 * [Yocto](https://github.com/junxnone/yocto4intel-corei7-64/wiki/Yocto-%E6%A1%86%E6%9E%B6)
    * devtool
 * Raspberry PI
-   * [Raspberrypi Install raspbian](https://github.com/junxnone/junxnone.github.io/wiki/Raspberrypi-Install-raspbian)
+   * [Install raspbian](https://github.com/junxnone/junxnone.github.io/wiki/Raspberrypi-Install-raspbian)
    * Raspberrypi Samba
-   * [Raspberrypi Boot from USB drive
+   * [Boot from USB drive
 ](https://github.com/junxnone/junxnone.github.io/wiki/Raspberrypi-Boot-from-USB-drive)
-   * [Raspberrypi 3B shadowsocks client setup](https://github.com/junxnone/junxnone.github.io/wiki/Raspberrypi-3B-shadowsocks-client-setup)
+   * [shadowsocks client setup](https://github.com/junxnone/junxnone.github.io/wiki/Raspberrypi-3B-shadowsocks-client-setup)
 * [Movidius™ Neural Compute Stick](https://github.com/junxnone/junxnone.github.io/wiki/Movidius%E2%84%A2-Neural-Compute-Stick)
    * ncsdk
    * ncappzoo
