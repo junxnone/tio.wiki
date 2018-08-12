@@ -4,6 +4,8 @@
 * Raspberry PI
    * [Raspberrypi Install raspbian](https://github.com/junxnone/junxnone.github.io/wiki/Raspberrypi-Install-raspbian)
    * Raspberrypi Samba
+   * [Raspberrypi Boot from USB drive
+](https://github.com/junxnone/junxnone.github.io/wiki/Raspberrypi-Boot-from-USB-drive)
 * [Movidius™ Neural Compute Stick](https://github.com/junxnone/junxnone.github.io/wiki/Movidius%E2%84%A2-Neural-Compute-Stick)
    * ncsdk
    * ncappzoo
