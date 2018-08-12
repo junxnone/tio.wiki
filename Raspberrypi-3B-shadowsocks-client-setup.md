@@ -71,3 +71,9 @@ sudo vi /etc/apt/apt.conf.d/10proxy
 ```
 Acquire::http::Proxy "http://127.0.0.1:8123";
 ```
+# 7 Setup the proxy for other windows/Linux/Phone in the LAN
+Use this proxy to set your device:
+```
+http://xxx.xxx.xxx.xxx:8123
+```
+> xxx.xxx.xxx.xxx is your Raspberrypi 3B IP
